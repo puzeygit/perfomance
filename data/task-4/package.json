@@ -1,0 +1,11 @@
+{
+  "name": "task-4-node-benchmark",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bench": "node node.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5"
+  }
+}

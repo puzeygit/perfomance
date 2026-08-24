@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+*.iml
+
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+data/task-4/thumbs/
